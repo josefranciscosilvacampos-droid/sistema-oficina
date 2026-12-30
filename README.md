@@ -1,35 +1,39 @@
 # Sistema de Gestão de Oficinas Mecânicas
 
-Aplicação web para gerenciamento de oficinas mecânicas, desenvolvida com Laravel, React, TypeScript e Inertia.js.
+Aplicação web desenvolvida para apoiar a organização e o gerenciamento de oficinas mecânicas, utilizando Laravel, React, TypeScript e Inertia.js.
 
-O projeto tem como objetivo organizar informações de clientes e, futuramente, centralizar o gerenciamento de veículos, serviços e ordens de serviço em uma única plataforma.
+O projeto está em desenvolvimento e tem como objetivo centralizar informações de clientes, veículos, serviços e ordens de serviço em uma única plataforma.
 
 ## Tecnologias utilizadas
 
 ### Backend
+
 - PHP 8.3+
 - Laravel 13
-- MySQL ou SQLite (conforme configuração)
+- Eloquent ORM
+- SQLite / MySQL
 
 ### Frontend
+
 - React 19
 - TypeScript
 - Inertia.js
 - Tailwind CSS 4
 - Vite Plus
 
-### Ferramentas e qualidade de código
+### Ferramentas de desenvolvimento e qualidade
+
 - Composer
-- Node.js
+- Node.js e npm
 - PHPStan
 - Laravel Pint
 - Pest PHP
-- TypeScript
 
 ## Funcionalidades
 
 ### Implementadas
-- Cadastro de usuários e autenticação.
+
+- Cadastro e autenticação de usuários.
 - Login e logout.
 - Recuperação e redefinição de senha.
 - Verificação de e-mail.
@@ -37,35 +41,38 @@ O projeto tem como objetivo organizar informações de clientes e, futuramente, 
 - Gerenciamento de perfil.
 - Configurações de segurança.
 - Cadastro de clientes.
-- Listagem de clientes.
-- Edição de dados dos clientes.
+- Listagem e consulta de clientes.
+- Edição dos dados cadastrais.
 - Exclusão de clientes com validações de relacionamento.
 
 ### Em desenvolvimento
+
 - Cadastro e gerenciamento de veículos.
 - Cadastro e gerenciamento de serviços.
 - Gerenciamento de ordens de serviço.
-- Integração entre clientes, veículos e ordens de serviço.
+- Relacionamento entre clientes, veículos e ordens de serviço.
 - Ampliação do painel administrativo.
 
 ## Estrutura do projeto
 
 ```text
-sistema_oficina/
+sistema-oficina/
 ├── app/
+│   ├── Actions/
 │   ├── Http/
 │   │   └── Controllers/
-│   └── Models/
+│   ├── Models/
+│   └── Providers/
 ├── database/
-│   ├── migrations/
 │   ├── factories/
+│   ├── migrations/
 │   └── seeders/
 ├── resources/
 │   ├── css/
 │   └── js/
 │       ├── components/
-│       ├── pages/
-│       └── layouts/
+│       ├── layouts/
+│       └── pages/
 ├── routes/
 ├── tests/
 ├── public/
@@ -79,72 +86,74 @@ sistema_oficina/
 - Composer.
 - Node.js 22 ou superior.
 - npm.
-- Banco de dados SQLite ou MySQL, conforme configuração.
+- SQLite ou MySQL.
 
 ## Como executar o projeto
 
 ### 1. Clonar o repositório
 
 ```bash
-git clone URL_DO_REPOSITORIO
-cd sistema_oficina
+git clone https://github.com/josefranciscosilvacampos-droid/sistema-oficina.git
+cd sistema-oficina
 ```
 
-### 2. Instalar as dependências e configurar o ambiente
+### 2. Instalar as dependências do backend
 
 ```bash
 composer install
 ```
 
-Copie o arquivo de ambiente:
+### 3. Configurar o ambiente
 
-```bash
-cp .env.example .env
-```
+Crie o arquivo `.env` a partir do exemplo:
 
-No Windows PowerShell, também é possível utilizar:
+No Windows PowerShell:
 
 ```powershell
 Copy-Item .env.example .env
 ```
 
-### 3. Gerar a chave da aplicação
+No Linux/macOS:
+
+```bash
+cp .env.example .env
+```
+
+### 4. Gerar a chave da aplicação
 
 ```bash
 php artisan key:generate
 ```
 
-### 4. Configurar o banco de dados
+### 5. Configurar o banco de dados
 
-Configure as variáveis de conexão no arquivo `.env`.
+Configure a conexão com SQLite ou MySQL no arquivo `.env`.
 
-Para SQLite, crie o arquivo do banco, caso ainda não exista:
+Em seguida, execute as migrations:
 
 ```bash
 php artisan migrate
 ```
 
-### 5. Instalar as dependências do frontend
+### 6. Instalar as dependências do frontend
 
 ```bash
 npm install
 ```
 
-### 6. Executar a aplicação
-
-Em um terminal:
+### 7. Executar a aplicação
 
 ```bash
 composer run dev
 ```
 
-A aplicação poderá ser acessada no endereço local informado pelo servidor.
+Acesse o endereço local informado pelo servidor de desenvolvimento.
 
 ## Testes e qualidade de código
 
-O projeto utiliza ferramentas para verificar padrões de código, tipagem e funcionamento da aplicação.
+O projeto possui testes automatizados e ferramentas de análise estática, formatação e verificação de tipos.
 
-Para executar as verificações automatizadas:
+Para executar as verificações:
 
 ```bash
 composer ci:check
@@ -154,4 +163,22 @@ composer ci:check
 
 **Em desenvolvimento.**
 
-O módulo de clientes possui operações de cadastro, consulta, atualização e exclusão implementadas. Os módulos de
+O módulo de clientes possui operações de cadastro, consulta, atualização e exclusão implementadas. Os demais módulos estão em fase de desenvolvimento e evolução.
+
+## Objetivos de desenvolvimento
+
+Este projeto também tem como objetivo aplicar conhecimentos de desenvolvimento Full Stack, incluindo:
+
+- Desenvolvimento de aplicações web.
+- Construção de interfaces com React e TypeScript.
+- Desenvolvimento backend com Laravel e PHP.
+- Modelagem e integração com banco de dados.
+- Validação de dados e regras de negócio.
+- Testes automatizados e boas práticas de programação.
+
+## Autor
+
+**José Francisco Silva Campos**
+
+- GitHub: https://github.com/josefranciscosilvacampos-droid
+- LinkedIn: https://www.linkedin.com/in/franciscocampos-desenvolvedorweb
