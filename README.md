@@ -4,6 +4,20 @@ Aplicação web desenvolvida para apoiar a organização e o gerenciamento de of
 
 O projeto está em desenvolvimento e tem como objetivo centralizar informações de clientes, veículos, serviços e ordens de serviço em uma única plataforma.
 
+## Telas do sistema
+
+### Tela de login
+
+![Tela de login](docs/images/login.png)
+
+### Painel principal
+
+![Painel principal](docs/images/dashboard.png)
+
+### Gerenciamento de clientes
+
+![Gerenciamento de clientes](docs/images/clientes.png)
+
 ## Tecnologias utilizadas
 
 ### Backend
